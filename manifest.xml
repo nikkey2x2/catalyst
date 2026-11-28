@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>nikkey2x2.catalyst</ID>
+  <Name>Catalyst - Chemistry Accelerator</Name>
+  <Author>nikkey2x2</Author>
+  <ModVersion>1.0</ModVersion>
+  <Description>One-click chemistry reaction speed up</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>Catalyst.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

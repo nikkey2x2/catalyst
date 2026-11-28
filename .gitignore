@@ -1,0 +1,6 @@
+bin/
+obj/
+publish.bat
+catalyst.vdf
+.vs/
+Catalyst.sln

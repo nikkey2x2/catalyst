@@ -1,0 +1,6 @@
+hk_catalyst_main,Accelerate reaction
+hk_catalyst_main_desc,"Hovering over a chemical container and pressing the key will rapidly tick the reactions inside, usually until stable.\nSource: Catalyst"
+opt_max_steps,Maximum steps
+opt_max_steps_desc,"Maximum amount of steps to simulate (range 25-1000); prevents looping if the reaction doesn't become stable for some reason. Set to high number to immediately finish the reaction, or lower it to 25 to skip fewer steps and reduce lag. Default: 500."
+opt_stable_steps,Stable steps
+opt_stable_steps_desc,How many steps in a row must be identical for the reaction to be considered done (range 2-20); keeping this at 3 should cover the vast majority of reactions. Default: 3.
